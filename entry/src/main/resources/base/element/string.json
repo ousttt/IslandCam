@@ -1,0 +1,11 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "灵动岛相机 - 仅供测试安装使用" },
+    { "name": "EntryAbility_desc", "value": "IslandCam主界面 | 开发者：高嵩 | QQ：916867331" },
+    { "name": "EntryAbility_label", "value": "IslandCam" },
+    { "name": "camera_reason", "value": "需要相机权限以使用灵动岛拍照功能" },
+    { "name": "storage_reason", "value": "需要存储权限以保存拍摄的照片到相册" },
+    { "name": "vibrate_reason", "value": "需要振动权限以提供快门触觉反馈" },
+    { "name": "accelerometer_reason", "value": "需要加速度传感器权限以实现拍立得显影效果" }
+  ]
+}

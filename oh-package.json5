@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "description": "IslandCam - 灵动岛创意相机",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.18"
+  }
+}

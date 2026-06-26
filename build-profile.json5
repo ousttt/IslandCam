@@ -1,0 +1,71 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/oust/.ohos/config/default_IslandCam_DCvaXtbU1u8vpTN61kCqU2jBhFEsXgwdZx1tK5oS4x0=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A6498154A55FFA8092A473F261AED6D4EA079C85A75484C21077EA62CEA3E96C0D27650D3E89D",
+          "profile": "/Users/oust/.ohos/config/default_IslandCam_DCvaXtbU1u8vpTN61kCqU2jBhFEsXgwdZx1tK5oS4x0=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/oust/.ohos/config/default_IslandCam_DCvaXtbU1u8vpTN61kCqU2jBhFEsXgwdZx1tK5oS4x0=.p12",
+          "storePassword": "0000001A656985471759228C868866ECB036E260D99CE808DE18CF2B4AADAB3D19FF62984A7235579A47"
+        }
+      },
+      {
+        "name": "release",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "/Users/oust/Desktop/IslandCam/release/islandcam_release.p12",
+          "storePassword": "0000001DB63B5A3C19C72F7E6A91011A3EE65A53787F9730FDF2C1E4C0965D1AD97ADEED4DDC1AB9B3D85B1C2B",
+          "keyAlias": "islandcam_release",
+          "keyPassword": "0000001D91B4922A069949DFE0F0D00F2229C47E12DF8E4657D01A1A71D71BB10F1216D86B48728715770A1144",
+          "signAlg": "SHA256withECDSA",
+          "profile": "/Users/oust/Desktop/IslandCam/release/islandcam.p7b",
+          "certpath": "/Users/oust/Desktop/IslandCam/release/islandcam.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "targetSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS"
+      },
+      {
+        "name": "release",
+        "signingConfig": "release",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "targetSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "release"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# Build output
+build/
+release/
+.hvigor/
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Signing — DO NOT COMMIT
+*.p12
+*.csr
+*.p7b
+*.cer
+material/
+
+# Dev tools / scripts
+fix_icon*.py
+regen_icons.py
+icon_raw/
+
+# Dependencies
+oh_modules/
+node_modules/
+
+# Local config
+local.properties
+
+# OS
+Thumbs.db
